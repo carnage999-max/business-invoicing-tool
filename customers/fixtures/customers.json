@@ -1,0 +1,74 @@
+[
+  {
+    "model": "customers.customer",
+    "pk": "550e8400-e29b-41d4-a716-446655440001",
+    "fields": {
+      "name": "Acme Corporation",
+      "email": "contact@acme.com",
+      "created_at": "2025-10-01T08:00:00Z"
+    }
+  },
+  {
+    "model": "customers.customer",
+    "pk": "550e8400-e29b-41d4-a716-446655440002",
+    "fields": {
+      "name": "Tech Solutions Inc",
+      "email": "info@techsolutions.com",
+      "created_at": "2025-10-02T09:15:00Z"
+    }
+  },
+  {
+    "model": "customers.customer",
+    "pk": "550e8400-e29b-41d4-a716-446655440003",
+    "fields": {
+      "name": "Global Enterprises Ltd",
+      "email": "hello@globalent.com",
+      "created_at": "2025-10-03T10:30:00Z"
+    }
+  },
+  {
+    "model": "customers.customer",
+    "pk": "550e8400-e29b-41d4-a716-446655440004",
+    "fields": {
+      "name": "Bright Innovations",
+      "email": "support@brightinnovations.com",
+      "created_at": "2025-10-04T11:45:00Z"
+    }
+  },
+  {
+    "model": "customers.customer",
+    "pk": "550e8400-e29b-41d4-a716-446655440005",
+    "fields": {
+      "name": "Digital Ventures",
+      "email": "business@digitalventures.com",
+      "created_at": "2025-10-05T13:00:00Z"
+    }
+  },
+  {
+    "model": "customers.customer",
+    "pk": "550e8400-e29b-41d4-a716-446655440006",
+    "fields": {
+      "name": "Creative Studio Co",
+      "email": "hello@creativestudio.com",
+      "created_at": "2025-10-06T14:20:00Z"
+    }
+  },
+  {
+    "model": "customers.customer",
+    "pk": "550e8400-e29b-41d4-a716-446655440007",
+    "fields": {
+      "name": "Financial Partners Group",
+      "email": "contact@fpgroup.com",
+      "created_at": "2025-10-07T15:35:00Z"
+    }
+  },
+  {
+    "model": "customers.customer",
+    "pk": "550e8400-e29b-41d4-a716-446655440008",
+    "fields": {
+      "name": "Premium Consulting",
+      "email": "inquiry@premiumconsulting.com",
+      "created_at": "2025-10-08T16:50:00Z"
+    }
+  }
+]
