@@ -2,6 +2,24 @@
 
 Simple, modular Python API for managing invoices, customers and line items. Built with Django REST Framework for local development and testing.
 
+## Table of Contents
+- [Features](#features)
+- [Requirements](#requirements)
+- [Quick Start](#quick-start)
+- [Project Structure](#project-structure)
+- [API Documentation](#api-documentation)
+  - [Customers](#customers)
+  - [Invoices](#invoices)
+  - [Health Check](#health-check)
+- [Development](#development)
+  - [Running Tests](#running-tests)
+  - [Code Quality](#code-quality)
+  - [Database Migrations](#database-migrations)
+- [Sample Data (Fixtures)](#sample-data-fixtures)
+- [Configuration & Secrets](#configuration--secrets)
+- [Production Deployment](#production-deployment)
+- [Troubleshooting](#troubleshooting)
+
 ## Features
 - RESTful API endpoints for invoices and customers
 - OpenAPI / interactive docs via drf-spectacular (Swagger UI & ReDoc)
@@ -14,7 +32,7 @@ Simple, modular Python API for managing invoices, customers and line items. Buil
 - pip
 - Git
 
-## Repository layout
+## Project Structure
 - `invoice_tool/`      # Django project settings, URLs, and WSGI
 - `invoices/`          # Invoices app (models, views, serializers, URLs)
 - `customers/`         # Customers app (models, views, serializers, URLs)
@@ -23,7 +41,7 @@ Simple, modular Python API for managing invoices, customers and line items. Buil
 - `.env`               # Environment variables (create this)
 - `requirements.txt`   # Python dependencies
 
-## Quickstart — local (venv)
+## Quick Start
 1. Clone the repository:
     ```
     git clone <repo-url>
@@ -75,7 +93,7 @@ Simple, modular Python API for managing invoices, customers and line items. Buil
     - Admin: http://localhost:8000/admin/
     - Health Check: http://localhost:8000/health/
 
-## API Endpoints
+## API Documentation
 
 ### Customers
 
@@ -313,7 +331,9 @@ GET /health/
 }
 ```
 
-## Running tests
+## Development
+
+### Running Tests
 
 Tests are organized per app (customers, invoices) using Django's test framework. Each test file includes:
 - **Model tests**: Validate model creation, relationships, and methods
@@ -347,8 +367,9 @@ python manage.py test invoices.tests.InvoicesModelTest.test_invoice_creation
 python manage.py test --verbosity=2
 ```
 
-## Linting & formatting
-To follow PEP style guidlines.
+### Code Quality
+
+To follow PEP style guidelines:
 - Lint with flake8:
     ```bash
     flake8
@@ -358,12 +379,8 @@ To follow PEP style guidlines.
     black .
     ```
 
-## Configuration & secrets
-- Store sensitive values in environment variables or a secrets manager
-- Never commit `.env` or credentials to version control
-- Use strong `SECRET_KEY` for production deployments
+### Database Migrations
 
-## Database migrations
 - Create a new migration after model changes:
     ```bash
     python manage.py makemigrations
@@ -373,7 +390,12 @@ To follow PEP style guidlines.
     python manage.py migrate
     ```
 
-## Fixtures (Sample Data)
+## Configuration & Secrets
+- Store sensitive values in environment variables or a secrets manager
+- Never commit `.env` or credentials to version control
+- Use strong `SECRET_KEY` for production deployments
+
+## Sample Data (Fixtures)
 
 Fixtures contain sample/dummy data for customers and invoices that can be used to populate the database. Each app has its own fixture file.
 
@@ -409,7 +431,8 @@ python3 manage.py flush
 python3 manage.py migrate
 ```
 
-## Production notes
+## Production Deployment
+
 - Use Postgres instead of SQLite for production
 - Enable HTTPS and use secure secret management
 - Set `DEBUG=False` in production
